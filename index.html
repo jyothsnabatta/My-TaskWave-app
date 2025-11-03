@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My TaskWave</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>My TaskWave</h1>
+
+  <!-- Task Form -->
+  <form id="taskForm">
+    <input type="text" id="taskInput" placeholder="Enter task" required>
+    <input type="date" id="dueDate">
+    <select id="priority">
+      <option value="Low">Low</option>
+      <option value="Medium">Medium</option>
+      <option value="High">High</option>
+    </select>
+    <select id="category">
+      <option value="Work">Work</option>
+      <option value="Personal">Personal</option>
+      <option value="Study">Study</option>
+    </select>
+    <select id="recurring">
+      <option value="None">None</option>
+      <option value="Daily">Daily</option>
+      <option value="Weekly">Weekly</option>
+    </select>
+    <button type="submit">Add Task</button>
+  </form>
+
+  <!-- Temporary Message -->
+  <div id="message" class="message"></div>
+
+  <!-- Message History -->
+  <div id="messageHistory" class="message-history"></div>
+
+  <!-- Search / Filter -->
+  <input type="text" id="searchInput" placeholder="Search tasks...">
+  <select id="filterCategory">
+    <option value="All">All Categories</option>
+    <option value="Work">Work</option>
+    <option value="Personal">Personal</option>
+    <option value="Study">Study</option>
+  </select>
+
+  <!-- Task List -->
+  <ul id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
